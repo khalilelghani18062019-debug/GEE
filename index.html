@@ -257,7 +257,9 @@
     .modal-box { border-radius: 16px; }
   }
 </style>
-</head>
+</head><link rel="manifest" href="manifest.json">
+<script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
+
 <body>
 
 <div id="toast" class="toast"></div>
