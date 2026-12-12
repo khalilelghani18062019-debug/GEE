@@ -1,0 +1,18 @@
+{
+  "name": "El ghani cell dan atk",
+  "short_name": "El Ghani POS",
+  "description": "Aplikasi Kasir POS dan PPOB El ghani cell dan atk",
+  "start_url": "/GEE/index.html",
+  "scope": "/GEE/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3144/3144456.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
